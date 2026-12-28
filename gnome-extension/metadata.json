@@ -1,0 +1,20 @@
+{
+  "uuid": "veyland@veytrix.os",
+  "name": "Veyland",
+  "description": "A notch-style dynamic island for the Veytrix OS top bar: music with synced lyrics, calls, a focus timer beside your reminders, a calendar, a file shelf, app usage, a system monitor, charging and system alerts, and a voice assistant.",
+  "shell-version": [
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51"
+  ],
+  "session-modes": [
+    "user",
+    "unlock-dialog"
+  ],
+  "settings-schema": "org.gnome.shell.extensions.isle",
+  "url": "https://github.com/nishansalian/veytrix",
+  "version-name": "1.9.2"
+}
